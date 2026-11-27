@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealVerdict — Black Friday 2026 deals, checked</title>
+<meta name="description" content="45 Black Friday and Cyber Monday deals, each found and price-checked by an agent on 27 November 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">Black Friday 2026 &middot; Friday 27 November</p>
+  <h1>DealVerdict</h1>
+  <p class="tagline">Every deal below was found and price-checked by an agent today — product, store, sale price, usual price, and the time it was checked. The badge on each card says whether it is really a deal, and why.</p>
+  <p id="stats" class="stats"></p>
+</header>
+
+<main>
+  <section id="filters" class="filters" aria-label="Search and filter deals">
+    <div class="filter-row">
+      <label class="search-label" for="search">Search deals</label>
+      <input id="search" type="search" placeholder="Try &ldquo;AirPods&rdquo;, &ldquo;TV&rdquo; or &ldquo;LEGO&rdquo;&hellip;" autocomplete="off">
+    </div>
+    <div class="filter-row">
+      <span class="filter-label" id="categories-label">Category</span>
+      <div id="categories" class="chips" role="group" aria-labelledby="categories-label"></div>
+    </div>
+    <div class="filter-row selects">
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>Minimum discount
+        <select id="min-discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="verdict">Best verdict first</option>
+          <option value="pct">Biggest discount</option>
+          <option value="saving">Biggest saving ($)</option>
+          <option value="priceAsc">Lowest price</option>
+          <option value="priceDesc">Highest price</option>
+          <option value="title">Name A–Z</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="real-only"> Real deals only (30%+ off or a new low)</label>
+    </div>
+  </section>
+
+  <div id="board"></div>
+
+  <section class="method" aria-label="How deals were checked">
+    <h2>How a deal gets on this board</h2>
+    <ol>
+      <li><strong>Found, not invented.</strong> Every product, store, price and link was shown by a store or a deals source when the agent checked it on 27 November 2026. A deal with no usual price shown is not listed.</li>
+      <li><strong>Checked, with a time.</strong> Each card names the source and the time the price was read. Prices move during Black Friday week — the store's page is the final word.</li>
+      <li><strong>Judged by the numbers.</strong> The discount is always computed from the two prices. A NEW LOW is a price the source called the lowest yet; otherwise 50%+ off is a DEEP CUT, 30%+ a REAL DEAL, 20%+ a STRONG DEAL, 10%+ a MODEST DEAL, and under 10% a ROUTINE SALE.</li>
+      <li><strong>Compared across stores.</strong> Where the same product is on sale at two stores, both prices are shown so you can see which store is cheaper.</li>
+    </ol>
+    <p class="sources">Sources read on 27 November 2026: Benzinga via TradingView (Black Friday tech deals, 05:34 UTC); beebulletin deals table (Best Buy prices re-checked 27 Nov); Tom's Guide under-$30 list and streaming deals (23 Nov); Yahoo Shopping Black Friday roundup (22 Nov). Store links go to the store's own listing for the product.</p>
+  </section>
+</main>
+
+<footer>
+  <p>DealVerdict — an independent deal finder. Not affiliated with any store named here. Prices as checked on 27 November 2026; check the store before you buy.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
